@@ -48,6 +48,8 @@ Atheismus, Humanismus und Freidenkertum — Bücher “Liberated from Religion�
 
 <a href="https://bittencourt.pages.dev/jean-meslier-testament">Jean Meslier’s Testament</a>
 
+<a href="https://bittencourt.pages.dev/happiness">Freedom and Happiness</a>
+
 <a href="https://bittencourt.pages.dev/religious-trauma">Treating Religious Wounds</a>
 
 <a href="https://bittencourt.pages.dev/quotes">Thoughts and Quotations</a>
