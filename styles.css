@@ -388,12 +388,7 @@ li:not(:first-child) { margin-top: 5px; }
 	width: 190px;
 }
 
-.margin-top-40px
-{
-	margin: 20px 0px 0px 0px;
-	text-indent: 0px;
-}
-
+.margin-top-40px { margin-top: 20px; }
 #menu { padding-top: 8px; }
 
 #menu h5
