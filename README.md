@@ -50,7 +50,7 @@ Atheismus, Humanismus und Freidenkertum — Bücher “Liberated from Religion�
 
 <a href="https://bittencourt.pages.dev/happiness">Freedom and Happiness</a>
 
-<a href="https://bittencourt.pages.dev/brainwashing">The Washing and Controlling of the Brain</a>
+<a href="https://bittencourt.pages.dev/brainwashing">Washing and Controlling the Brain</a>
 
 <a href="https://bittencourt.pages.dev/religious-trauma">Treating Religious Wounds</a>
 
