@@ -36,6 +36,8 @@ Atheismus, Humanismus und Freidenkertum — Bücher “Liberated from Religion�
 
 <a href="https://bittencourt.pages.dev/spinoza">Spinoza: Pantheist or Atheist?</a>
 
+<a href="https://bittencourt.pages.dev/spinoza-wellbeing">Lessons on Life Management</a>
+
 <a href="https://bittencourt.pages.dev/god-exists">God Doesn’t Exist</a>
 
 <a href="https://bittencourt.pages.dev/god">I Am God</a>
