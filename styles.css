@@ -119,15 +119,9 @@ img.below-h1
 	margin-top: 29px;
 }
 
-.below-quote-author
+.below-quote
 {
-	margin: 21px 0px 0px 0px;
-	text-indent: 0px;
-}
-
-.below-quote-source
-{
-	margin: -3px 0px 0px 0px;
+	margin: 30px 0px 0px 0px;
 	text-indent: 0px;
 }
 
@@ -461,12 +455,15 @@ p
 
 .quote
 {
+	background: #eee;
+	border-radius: 8px;
 	font-family: 'Roboto', Sans-Serif;
 	font-size: 1.2rem;
 	font-weight: bold;
 	letter-spacing: 0.01rem;
 	line-height: 1.4;
-	margin: 20px 40px 0px 40px;
+	margin: 30px 40px 0px 40px;
+	padding: 12px 18px 12px 18px;
 	text-align: left;
 	text-indent: -0.75ch;
 }
@@ -477,7 +474,7 @@ p
 	font-size: 1.1rem;
 	font-weight: normal;
 	line-height: 1.5;
-	margin: 5px 0px;
+	margin: 5px 0px 0px 0px;
 	text-align: right;
 }
 
@@ -504,7 +501,7 @@ p
 	display: block;
 	font-size: 1rem;
 	font-weight: normal;
-	margin: -11px 0px 26px 0px;
+	margin: -6px 0px 0px 0px;
 	text-align: right;
 }
 
