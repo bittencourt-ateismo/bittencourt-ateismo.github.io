@@ -424,7 +424,7 @@ li:not(:first-child) { margin-top: 5px; }
 
 ol
 {
-	margin: 20px 0px 20px -19px;
+	margin: 20px 0px 20px -20px;
 	text-align: initial;
 }
 
@@ -553,7 +553,7 @@ p
 
 ul
 {
-	margin: 20px 0px 20px -19px;
+	margin: 20px 0px 20px -20px;
 	text-align: initial;
 }
 
