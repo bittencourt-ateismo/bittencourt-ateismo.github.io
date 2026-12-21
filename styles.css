@@ -623,6 +623,7 @@ ul
 
 	.navigation-bottom-arrows { font-size: 1.19rem; }
 	.navigation-bottom-button { font-size: 1.2rem; }
+	.quote { margin: 30px 15px 0px 15px; }
 }
 
 @media only screen and (max-width: 414px)
