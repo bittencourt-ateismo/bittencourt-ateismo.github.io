@@ -122,6 +122,43 @@ img.below-h1
 }
 
 blockquote { margin: 0px; }
+
+.blockquote
+{
+	background: #eee;
+	border-radius: 8px;
+	font-family: 'Roboto', Sans-Serif;
+	letter-spacing: 0.01rem;
+	line-height: 1.4;
+	margin: 30px 20px 0px 20px;
+	padding: 12px 18px 12px 18px;
+}
+
+.blockquote-author
+{
+	font-size: 1.1rem;
+	font-weight: normal;
+	line-height: 1.5;
+	margin: 5px 0px 0px 0px;
+	text-align: right;
+}
+
+.blockquote-quote
+{
+	font-size: 1.2rem;
+	font-weight: bold;
+	text-align: left;
+	text-indent: -0.75ch;
+}
+
+.blockquote-source
+{
+	font-size: 1rem;
+	font-weight: normal;
+	margin: -6px 0px 0px 0px;
+	text-align: right;
+}
+
 .bold { font-weight: bold; }
 .bullets { color: #bbb; }
 .center { text-align: center; }
@@ -450,31 +487,6 @@ p
 	text-indent: -40px;
 }
 
-.quote
-{
-	background: #eee;
-	border-radius: 8px;
-	font-family: 'Roboto', Sans-Serif;
-	font-size: 1.2rem;
-	font-weight: bold;
-	letter-spacing: 0.01rem;
-	line-height: 1.4;
-	margin: 30px 20px 0px 20px;
-	padding: 12px 18px 12px 18px;
-	text-align: left;
-	text-indent: -0.75ch;
-}
-
-.quote-author
-{
-	display: block;
-	font-size: 1.1rem;
-	font-weight: normal;
-	line-height: 1.5;
-	margin: 5px 0px 0px 0px;
-	text-align: right;
-}
-
 .quotes-from-books
 {
 	font-family: 'Roboto', Sans-Serif;
@@ -491,15 +503,6 @@ p
 	margin-top: 25px;
 	text-align: center;
 	text-indent: 0px;
-}
-
-.quote-source
-{
-	display: block;
-	font-size: 1rem;
-	font-weight: normal;
-	margin: -6px 0px 0px 0px;
-	text-align: right;
 }
 
 .religions-symbols
