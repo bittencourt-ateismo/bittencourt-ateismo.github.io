@@ -56,6 +56,8 @@ Atheismus, Humanismus und Freidenkertum — Bücher “Liberated from Religion�
 
 <a href="https://bittencourt.pages.dev/cults">Dangerous Cults</a>
 
+<a href="https://bittencourt.pages.dev/coaching">Life Coaches From Hell</a>
+
 <a href="https://bittencourt.pages.dev/religious-trauma">Treating Religious Wounds</a>
 
 <a href="https://bittencourt.pages.dev/quotes">Thoughts and Quotations</a>
